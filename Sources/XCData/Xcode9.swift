@@ -28,6 +28,7 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.4.1/Xcode_9.4.1.xip",
+                   sizeInBytes: 5271270648,
                    sha1: "6236a6d7c9da0449f8c3220d568ae952819f4a3a"),
             .notes("https://developer.apple.com/library/archive/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-DontLinkElementID_1")
           ]),
@@ -49,6 +50,7 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.4/Xcode_9.4.xip",
+                   sizeInBytes: 5271108831,
                    sha1: "17d22ca295922a810ae69b0ae1bab7b1e3304b1d"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-DontLinkElementID_1")
           ]),
@@ -70,6 +72,7 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta_2/Xcode_9.4_beta_2.xip",
+                   sizeInBytes: 5262925026,
                    sha1: "306fc15deb90228194226d2556c07220ce2d060f"),
             .notes("https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta_2/Release_Notes_for_Xcode_9.4_beta_2.pdf")
           ]),
@@ -91,6 +94,7 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta/Xcode_9.4_beta.xip",
+                   sizeInBytes: 5260307675,
                    sha1: "0300e0f756c87cf732c07ddf768dcacf3fa3112b"),
             .notes("https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta/Xcode_9.4_beta_Release_Notes.pdf")
           ]),
@@ -113,11 +117,12 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3.1/Xcode_9.3.1.xip",
+                   sizeInBytes: 5235006688,
                    sha1: "f10bf92c8dfb0dda451688d0335bab0d1cea2ce7"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-DontLinkElementID_1")
           ]),
     
-
+    
     Xcode(number: "9.3",
           build: "9E145",
           releaseKind: .release,
@@ -135,11 +140,12 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3/Xcode_9.3.xip",
+                   sizeInBytes: 5235010787,
                    sha1: "8c054e8b318b9d567177a8c2e230a9a6c7a603a6"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-DontLinkElementID_1")
           ]),
     
-
+    
     Xcode(number: "9.3",
           build: "9Q127n",
           releaseKind: .beta(4),
@@ -157,10 +163,11 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_4/Xcode_9.3_beta_4.xip",
+                   sizeInBytes: 5538868446,
                    sha1: "cb213d2a7164c62ee312d9f6aa89e5b1e7e5630d")
           ]),
     
-
+    
     Xcode(number: "9.3",
           build: "9Q117m",
           releaseKind: .beta(3),
@@ -178,9 +185,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_3/Xcode_9.3_beta_3.xip",
+                   sizeInBytes: 5548453093,
                    sha1: "d23f0dc8a589b3bd6e224784f44aa441d81f1872")
           ]),
-
+    
     Xcode(number: "9.3",
           build: "9Q107o",
           releaseKind: .beta(2),
@@ -198,9 +206,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_2/Xcode_9.3_beta_2.xip",
+                   sizeInBytes: 5519396065,
                    sha1: "953d43c6009f73a1893e0688d36fdf6407d16ee6")
           ]),
-
+    
     Xcode(number: "9.3",
           build: "9Q98q",
           releaseKind: .beta(1),
@@ -218,9 +227,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta/Xcode_9.3_beta.xip",
+                   sizeInBytes: 5511941343,
                    sha1: "3d1f4918810b173ff205b64a2006bb163d9cf5b1")
           ]),
-
+    
     Xcode(number: "9.2",
           build: "9C40b",
           releaseKind: .release,
@@ -238,10 +248,11 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.2/Xcode_9.2.xip",
+                   sizeInBytes: 5478644961,
                    sha1: "cd93fc78fbbb34e135a4c4f0121f9fe559260399"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW936")
           ]),
-
+    
     Xcode(number: "9.2",
           build: "9C34b",
           releaseKind: .beta(2),
@@ -259,9 +270,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.2_Beta_2/Xcode_9.2_Beta_2.xip",
+                   sizeInBytes: 5472226528,
                    sha1: "405894ed89e08566955ffba2faf37a0bfbd6c3c0")
           ]),
-
+    
     Xcode(number: "9.2",
           build: "9C32c",
           releaseKind: .beta(1),
@@ -279,9 +291,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.2_Beta/Xcode_9.2_Beta.xip",
+                   sizeInBytes: 5475319009,
                    sha1: "22b1a95b67ea688781a8c128bb047cc3f8d954b1")
           ]),
-
+    
     Xcode(number: "9.1",
           build: "9B55",
           releaseKind: .release,
@@ -299,10 +312,11 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.1/Xcode_9.1.xip",
+                   sizeInBytes: 5442772192,
                    sha1: "3bfa10edf51e461cfb0459d2a2bdd2228dc9ff70"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW881")
           ]),
-
+    
     Xcode(number: "9.0.1",
           build: "9A1004",
           releaseKind: .release,
@@ -320,10 +334,11 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.0.1/Xcode_9.0.1.xip",
+                   sizeInBytes: 5442843891,
                    sha1: "fe80d3396ff6b91659b4b7888893101dae5b1ad9"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW922")
           ]),
-
+    
     Xcode(number: "9.1",
           build: "9B46",
           releaseKind: .beta(2),
@@ -341,9 +356,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.1_beta_2/Xcode_9.1_beta2.xip",
+                   sizeInBytes: 5433396446,
                    sha1: "d3dc799afac2f7b70ff0beb96dfeaddd044bbf92")
           ]),
-
+    
     Xcode(number: "9.1",
           build: "9B37",
           releaseKind: .beta(1),
@@ -361,9 +377,10 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9.1_beta/Xcode_9.1_beta.xip",
+                   sizeInBytes: 5455453408,
                    sha1: "2d282eac5bbef51683fc857311ef900e8ca1fcf4")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9A235",
           releaseKind: .release,
@@ -381,10 +398,11 @@ let xcodes9: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_9/Xcode_9.xip",
+                   sizeInBytes: 5370313953,
                    sha1: "d934fa6304d3aa890b02c3998e139be5a355469d"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW878")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M214v",
           releaseKind: .beta(6),
@@ -396,7 +414,7 @@ let xcodes9: Array<Xcode> = [
             .watchOS(build: "15R5363a"),
             .tvOS(build: "15J5368a")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M202q",
           releaseKind: .beta(5),
@@ -408,7 +426,7 @@ let xcodes9: Array<Xcode> = [
             .watchOS(build: "15R5345f"),
             .tvOS(build: "15J5347f")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M189t",
           releaseKind: .beta(4),
@@ -420,7 +438,7 @@ let xcodes9: Array<Xcode> = [
             .watchOS(build: "15R5331f"),
             .tvOS(build: "15J5333e")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M174d",
           releaseKind: .beta(3),
@@ -432,7 +450,7 @@ let xcodes9: Array<Xcode> = [
             .watchOS(build: "15R5321g"),
             .tvOS(build: "15J5324e")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M137d",
           releaseKind: .beta(2),
@@ -444,7 +462,7 @@ let xcodes9: Array<Xcode> = [
             .watchOS(build: "15R5307j"),
             .tvOS(build: "15J5310e")
           ]),
-
+    
     Xcode(number: "9.0",
           build: "9M136h",
           releaseKind: .beta(1),

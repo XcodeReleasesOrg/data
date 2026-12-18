@@ -21,6 +21,7 @@ let xcodes2: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_2.5_developer_tools/xcode25_8m2558_developerdvd.dmg",
+                   sizeInBytes: 946768492,
                    sha1: "30884704b0a4b098f02ccbb753958cd5331b8982"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_2.5_developer_tools/relnotesxcode25.pdf")
           ]),
@@ -32,6 +33,7 @@ let xcodes2: Array<Xcode> = [
           requires: "10.4",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_2.4.1/xcode_2.4.1_8m1910_6936315.dmg",
+                   sizeInBytes: 968079156,
                    sha1: "15204bc175c68c62045521c2b8df00760d1c4efc"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_2.4.1/xcode_2.4.1.readme.pdf")
           ]),
@@ -43,6 +45,7 @@ let xcodes2: Array<Xcode> = [
           requires: "10.4",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_2.4/xcode_2.4_8k1079_6936199.dmg",
+                   sizeInBytes: 983820084,
                    sha1: "6c28120018125eb98de1d38035f89052ea1a4ad2"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_2.4/xcode_2.4_readme.pdf")
           ]),
@@ -54,6 +57,7 @@ let xcodes2: Array<Xcode> = [
           requires: "10.4",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_2.3/xcode_2.3_8m1780_oz693620813.dmg",
+                   sizeInBytes: 959543092,
                    sha1: "aa768c0fb979eeb11c29f177f68c763fab14ea3f"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_2.3/xcode_2.3_readme_20060522.pdf")
           ]),
@@ -66,6 +70,7 @@ let xcodes2: Array<Xcode> = [
           requires: "10.4",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_tools_2.2.1/xcode_2.2.1_8g1165_018213632.dmg",
+                   sizeInBytes: 863467316,
                    sha1: "09b6520f017f6b49777de1b14b9ef53b46fd4427"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_tools_2.2.1/xcode_2.2.1_readme.pdf")
           ]),

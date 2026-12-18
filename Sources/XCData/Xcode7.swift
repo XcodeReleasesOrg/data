@@ -10,7 +10,7 @@ import Foundation
 import XcodeReleases
 
 let xcodes7: Array<Xcode> = [
-
+    
     Xcode(number: "7.3.1",
           build: "7D1014",
           releaseKind: .release,
@@ -29,10 +29,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.3.1/Xcode_7.3.1.dmg",
+                   sizeInBytes: 5202388728,
                    sha1: "3016654b6f3574b937cbb5f7dd11c98bd3ab7b4e"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW217")
           ]),
-
+    
     Xcode(number: "7.3.1",
           build: "7D1012",
           releaseKind: .gmSeed(1),
@@ -44,7 +45,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V143"),
             .tvOS(build: "13Y227")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D175",
           releaseKind: .release,
@@ -63,10 +64,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.3/Xcode_7.3.dmg",
+                   sizeInBytes: 5199845256,
                    sha1: "2a9ad88e2144022fc81cdc1976e79b3d35a235b8"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW233")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D162j",
           releaseKind: .beta(5),
@@ -78,7 +80,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V5140a"),
             .tvOS(build: "13Y5220b")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D152p",
           releaseKind: .beta(4),
@@ -90,7 +92,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V5129c"),
             .tvOS(build: "13Y5210c")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D141l",
           releaseKind: .beta(3),
@@ -102,7 +104,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V5117c"),
             .tvOS(build: "13Y5198c")
           ]),
-
+    
     Xcode(number: "7.2.1",
           build: "7C1002",
           releaseKind: .release,
@@ -121,10 +123,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.2.1/Xcode_7.2.1.dmg",
+                   sizeInBytes: 4733690222,
                    sha1: "afebf0fb8f537948c04b0439cab0cc93136f158c"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW264")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D129n",
           releaseKind: .beta(2),
@@ -136,7 +139,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V5108b"),
             .tvOS(build: "13Y5189c")
           ]),
-
+    
     Xcode(number: "7.3",
           build: "7D111g",
           releaseKind: .beta(1),
@@ -148,7 +151,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13V5098e"),
             .tvOS(build: "13Y5179e")
           ]),
-
+    
     Xcode(number: "7.2",
           build: "7C68",
           releaseKind: .release,
@@ -167,10 +170,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.2/Xcode_7.2.dmg",
+                   sizeInBytes: 4733718212,
                    sha1: "df227623ba15036c0684e3c1edb0ee034b8ef692"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW270")
           ]),
-
+    
     Xcode(number: "7.1.1",
           build: "7B1005",
           releaseKind: .release,
@@ -184,10 +188,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.1.1/Xcode_7.1.1.dmg",
+                   sizeInBytes: 4616944303,
                    sha1: "33163b3cbff846224a2661c08ef8e737f0da0762"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW291")
           ]),
-
+    
     Xcode(number: "7.2",
           build: "7C62b",
           releaseKind: .beta(4),
@@ -199,7 +204,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13U5077a")
           ]),
-
+    
     Xcode(number: "7.2",
           build: "7C62",
           releaseKind: .beta(3),
@@ -211,7 +216,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13U5069b")
           ]),
-
+    
     Xcode(number: "7.2",
           build: "7C46t",
           releaseKind: .beta(2),
@@ -223,7 +228,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13U5061c")
           ]),
-
+    
     Xcode(number: "7.2",
           build: "7C46l",
           releaseKind: .beta(1),
@@ -235,7 +240,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13T393")
           ]),
-
+    
     Xcode(number: "7.1",
           build: "7B91b",
           releaseKind: .release,
@@ -254,10 +259,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.1/Xcode_7.1.dmg",
+                   sizeInBytes: 4617042305,
                    sha1: "d4e9b9e8e33eb2cc7793143761404fbb650090d4"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW300")
           ]),
-
+    
     Xcode(number: "7.1",
           build: "7B85",
           releaseKind: .beta(3),
@@ -269,7 +275,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13T5379f")
           ]),
-
+    
     Xcode(number: "7.0.1",
           build: "7A1001",
           releaseKind: .release,
@@ -287,10 +293,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7.0.1/Xcode_7.0.1.dmg",
+                   sizeInBytes: 3847783905,
                    sha1: "f750bd86359383a77d4b57714b05e6725eaec76c"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW324")
           ]),
-
+    
     Xcode(number: "7.1",
           build: "7B75",
           releaseKind: .beta(2),
@@ -302,7 +309,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13T5365h")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A220",
           releaseKind: .release,
@@ -320,10 +327,11 @@ let xcodes7: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_7/Xcode_7.dmg",
+                   sizeInBytes: 3846389102,
                    sha1: "4afc067e5fc9266413c157167a123c8cdfdfb15e"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW326")
           ]),
-
+    
     Xcode(number: "7.1",
           build: "7B60",
           releaseKind: .beta(1),
@@ -335,7 +343,7 @@ let xcodes7: Array<Xcode> = [
             .watchOS(build: "13S343"),
             .tvOS(build: "13T5347l")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A218",
           releaseKind: .gmSeed(1),
@@ -346,7 +354,7 @@ let xcodes7: Array<Xcode> = [
             .iOS(build: "13A340"),
             .watchOS(build: "13S343")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A192o",
           releaseKind: .beta(6),
@@ -357,7 +365,7 @@ let xcodes7: Array<Xcode> = [
             .iOS(build: "13A4325c"),
             .watchOS(build: "13S5325c")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A176x",
           releaseKind: .beta(5),
@@ -369,7 +377,7 @@ let xcodes7: Array<Xcode> = [
             .iOS(build: "13A4325c"),
             .watchOS(build: "13S5325c")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A165t",
           releaseKind: .beta(4),
@@ -381,7 +389,7 @@ let xcodes7: Array<Xcode> = [
             .iOS(build: "13A4305g"),
             .watchOS(build: "13S5305d")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A152u",
           releaseKind: .beta(3),
@@ -393,7 +401,7 @@ let xcodes7: Array<Xcode> = [
             .iOS(build: "13A4293f"),
             .watchOS(build: "13S5293f")
           ]),
-
+    
     Xcode(number: "7.0",
           build: "7A121l",
           releaseKind: .beta(2),

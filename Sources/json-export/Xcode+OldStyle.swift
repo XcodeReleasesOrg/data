@@ -83,6 +83,10 @@ extension Xcode {
                     "url": download.url.absoluteString
                 ]
                 
+                if let size = download.sizeInBytes {
+                    dlInfo["size"] = size
+                }
+                
                 if let architectures = download.architectures, architectures.isEmpty == false {
                     dlInfo["architectures"] = architectures.map(\.rawValue)
                 }
@@ -103,6 +107,7 @@ extension Xcode {
         old["_swiftOrder"] = self.swiftOrder ?? 0
         old["_versionOrder"] = self.versionOrder
         old["_dateOrder"] = self.dateOrder
+        if isCurrent { old["_isCurrent"] = self.isCurrent }
 
         return old
     }

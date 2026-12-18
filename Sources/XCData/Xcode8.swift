@@ -10,7 +10,7 @@ import Foundation
 import XcodeReleases
 
 let xcodes8: Array<Xcode> = [
-
+    
     Xcode(number: "8.3.3",
           build: "8E3004b",
           releaseKind: .release,
@@ -28,10 +28,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.3.3/Xcode_8.3.3.xip",
+                   sizeInBytes: 4517010666,
                    sha1: "67023787df49c91ff5d6a67e12d165bc610f0022"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW870")
           ]),
-
+    
     Xcode(number: "8.3.2",
           build: "8E2002",
           releaseKind: .release,
@@ -49,10 +50,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.3.2/Xcode_8.3.2.xip",
+                   sizeInBytes: 4488391909,
                    sha1: "4e7e97e6e2c5c92432a04e657dfe94226849cb51"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW853")
           ]),
-
+    
     Xcode(number: "8.3.1",
           build: "8E1000a",
           releaseKind: .release,
@@ -70,10 +72,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.3.1/Xcode_8.3.1.xip",
+                   sizeInBytes: 4495662305,
                    sha1: "320e0c26daec62ef2fbc67bac26642fc6f2b0a90"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW848")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8E162",
           releaseKind: .release,
@@ -91,10 +94,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.3/Xcode_8.3.xip",
+                   sizeInBytes: 4499938533,
                    sha1: "a6a6bad2206d56fbd04b38c17429ca032825147b"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW160")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8E160",
           releaseKind: .beta(5),
@@ -106,7 +110,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14V243"),
             .tvOS(build: "14W260")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8W143q",
           releaseKind: .beta(4),
@@ -118,7 +122,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14V5239a"),
             .tvOS(build: "14W5257a")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8W132p",
           releaseKind: .beta(3),
@@ -130,7 +134,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14V5224d"),
             .tvOS(build: "14W5241c")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8W120l",
           releaseKind: .beta(2),
@@ -142,7 +146,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14V5214d"),
             .tvOS(build: "14W5231c")
           ]),
-
+    
     Xcode(number: "8.3",
           build: "8W109m",
           releaseKind: .beta(1),
@@ -154,7 +158,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14V5205c"),
             .tvOS(build: "14W5222c")
           ]),
-
+    
     Xcode(number: "8.2.1",
           build: "8C1002",
           releaseKind: .release,
@@ -170,13 +174,14 @@ let xcodes8: Array<Xcode> = [
             .llvm(number: "3.9.0"),
             .clang(number: "8.0.0", build: "800.0.42.1"),
             .swift(number: "3.0.2", build: "800.0.63")
-         ],
+          ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.2.1/Xcode_8.2.1.xip",
+                   sizeInBytes: 4521385190,
                    sha1: "84c69fcf79bc65388dbea75161b88d9984acea1f"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW157")
           ]),
-
+    
     Xcode(number: "8.2",
           build: "8C38",
           releaseKind: .release,
@@ -195,10 +200,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.2/Xcode_8.2.xip",
+                   sizeInBytes: 4521217251,
                    sha1: "e2d13308b544bf2ee6d6f8212cccbf29513d3ef1"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW9")
           ]),
-
+    
     Xcode(number: "8.2",
           build: "8C30a",
           releaseKind: .beta(2),
@@ -210,7 +216,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S471a"),
             .tvOS(build: "14U5582a")
           ]),
-
+    
     Xcode(number: "8.2",
           build: "8C23",
           releaseKind: .beta(1),
@@ -222,7 +228,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S471a"),
             .tvOS(build: "14U5565c")
           ]),
-
+    
     Xcode(number: "8.1",
           build: "8B62",
           releaseKind: .release,
@@ -241,10 +247,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8.1/Xcode_8.1.xip",
+                   sizeInBytes: 4441292005,
                    sha1: "6c084896634167054685874871aeda2b41f0a621"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW24")
           ]),
-
+    
     Xcode(number: "8.1",
           build: "8T61a",
           releaseKind: .gmSeed(1),
@@ -256,7 +263,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S471a"),
             .tvOS(build: "14T328")
           ]),
-
+    
     Xcode(number: "8.1",
           build: "8T47",
           releaseKind: .beta(3),
@@ -268,7 +275,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S467"),
             .tvOS(build: "14T328")
           ]),
-
+    
     Xcode(number: "8.1",
           build: "8T46g",
           releaseKind: .beta(2),
@@ -280,7 +287,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S462"),
             .tvOS(build: "14T328")
           ]),
-
+    
     Xcode(number: "8.1",
           build: "8T29o",
           releaseKind: .beta(1),
@@ -292,7 +299,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S452"),
             .tvOS(build: "14T328")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8A218a",
           releaseKind: .release,
@@ -311,10 +318,11 @@ let xcodes8: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_8/Xcode_8.xip",
+                   sizeInBytes: 4409982185,
                    sha1: "57c57b5913bf6d12844e404a82e6d5deae1c6453"),
             .notes("https://developer.apple.com/library/content/releasenotes/DeveloperTools/RN-Xcode/Chapters/Introduction.html#//apple_ref/doc/uid/TP40001051-CH1-SW78")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8A218a",
           releaseKind: .gmSeed(1),
@@ -326,7 +334,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S326"),
             .tvOS(build: "14T328")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S201h",
           releaseKind: .beta(6),
@@ -338,7 +346,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S5320a"),
             .tvOS(build: "14T5326a")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S193k",
           releaseKind: .beta(5),
@@ -350,7 +358,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S5315a"),
             .tvOS(build: "14T5321a")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S188o",
           releaseKind: .beta(4),
@@ -362,7 +370,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S5302d"),
             .tvOS(build: "14T5308d")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S174q",
           releaseKind: .beta(3),
@@ -374,7 +382,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S5290d"),
             .tvOS(build: "14T5296d")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S162m",
           releaseKind: .beta(2),
@@ -386,7 +394,7 @@ let xcodes8: Array<Xcode> = [
             .watchOS(build: "14S5278d"),
             .tvOS(build: "14T5284c")
           ]),
-
+    
     Xcode(number: "8.0",
           build: "8S128d",
           releaseKind: .beta(1),

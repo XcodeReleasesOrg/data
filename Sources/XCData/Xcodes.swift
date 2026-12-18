@@ -137,7 +137,7 @@ extension Xcode {
         let majorVersions = Set(currentXcodes.map(\.majorVersion)).sorted(by: >)
         
         let latestMajorVersion = majorVersions[0]
-        let previousMajorVersion = majorVersions[1]
+        let previousMajorVersion = latestMajorVersion - 1
         
         // build a range that includes the largest major version and the version prior to it
         // NOTE: these are not guaranteed to be consecutive, as evidenced by the Xcode 16 -> 26 jump.

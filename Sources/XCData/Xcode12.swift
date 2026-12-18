@@ -27,6 +27,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5.1/Xcode_12.5.1.xip",
+                   sizeInBytes: 11793805435,
                    sha1: "315560dfcf1a26a71de1d2be22d20fa52bb3848b"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5_1-release-notes")
           ]),
@@ -48,6 +49,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5/Xcode_12.5.xip",
+                   sizeInBytes: 11792740967,
                    sha1: "4dbc71f78317d8dd4868ce453a22be29d435e6f3"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5-release-notes")
           ]),
@@ -69,6 +71,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5_Release_Candidate/Xcode_12.5_Release_Candidate.xip",
+                   sizeInBytes: 11792740967,
                    sha1: "4dbc71f78317d8dd4868ce453a22be29d435e6f3"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5-release-notes")
           ]),
@@ -90,6 +93,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta_3/Xcode_12.5_beta_3.xip",
+                   sizeInBytes: 11759734759,
                    sha1: "e0cf43bec0c5bed98ec52668d322ccf2f53969b4"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5-beta-release-notes/")
           ]),
@@ -111,6 +115,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta_2/Xcode_12.5_beta_2.xip",
+                   sizeInBytes: 11757120121,
                    sha1: "d18783f32648f7284e54df74987fb594b66c5e37"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5-beta-release-notes/")
           ]),
@@ -132,6 +137,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta/Xcode_12.5_beta.xip",
+                   sizeInBytes: 11872421094,
                    sha1: "7168e7735cac047091cf8c063de8a906bee781a2"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_5-beta-release-notes/")
           ]),
@@ -153,6 +159,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.4/Xcode_12.4.xip",
+                   sizeInBytes: 11655535601,
                    sha1: "85d77f3876bd3a955b4422e10d2e9acd9a11f104"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_4-release-notes")
           ]),
@@ -174,6 +181,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.4_Release_Candidate/Xcode_12.4_Release_Candidate.xip",
+                   sizeInBytes: 11655535601,
                    sha1: "85d77f3876bd3a955b4422e10d2e9acd9a11f104"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_4-rc-release-notes/")
           ]),
@@ -195,6 +203,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.3/Xcode_12.3.xip",
+                   sizeInBytes: 11632302760,
                    sha1: "2e06e98d11662abc64b0abe2217c094fd907433f"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_3-release-notes/")
           ]),
@@ -216,6 +225,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.3_Release_Candidate/Xcode_12.3_Release_Candidate.xip",
+                   sizeInBytes: 11632302760,
                    sha1: "2e06e98d11662abc64b0abe2217c094fd907433f"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_3-release-notes/")
           ]),
@@ -237,6 +247,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.3_beta/Xcode_12.3_beta.xip",
+                   sizeInBytes: 11572248770,
                    sha1: "9fa1a107c0c5a19d5b41502a960d44e219ecc3cf"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_3-beta-release-notes")
           ]),
@@ -258,6 +269,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.2/Xcode_12.2.xip",
+                   sizeInBytes: 11429769178,
                    sha1: "6f38028b35828d28ccf8352ce4dff376f8d1132e"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_2-release-notes")
           ]),
@@ -279,6 +291,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.2_Release_Candidate/Xcode_12.2_Release_Candidate.xip",
+                   sizeInBytes: 11428618390,
                    sha1: "a446710258e555978f1bb3e96218a4315509df86"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_2-release-notes")
           ]),
@@ -300,6 +313,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.1.1_Release_Candidate/Xcode_12.1.1_Release_Candidate.xip",
+                   sizeInBytes: 11456977862,
                    sha1: "940320913ac3a7401f5f9ab45c0410dc717c52ee"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_1_1-release-notes/")
           ]),
@@ -321,6 +335,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.1/Xcode_12.1.xip",
+                   sizeInBytes: 11308399439,
                    sha1: "722c4f0316e7c469294c277eaf59975c1a40e061"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_1-release-notes/")
           ]),
@@ -342,6 +357,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.1_GM_seed/Xcode_12.1_GM_seed.xip",
+                   sizeInBytes: 11308399439,
                    sha1: "722c4f0316e7c469294c277eaf59975c1a40e061"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_1-release-notes")
           ]),
@@ -363,6 +379,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta_3/Xcode_12.2_beta_3.xip",
+                   sizeInBytes: 11413927871,
                    sha1: "39c3d671338bc383a9a4ebb6622146ed932c8493"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_2-beta-release-notes/")
           ]),
@@ -384,6 +401,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta_2/Xcode_12.2_beta_2.xip",
+                   sizeInBytes: 11253768273,
                    sha1: "3987484df673dc42c6b5b2966acb93d9c61775c7"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_2-beta-release-notes/")
           ]),
@@ -405,10 +423,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.0.1/Xcode_12.0.1.xip",
+                   sizeInBytes: 11210638916,
                    sha1: "811c779b1bd0b1c83d552502e352c128610f28f7"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_0_1-release-notes")
           ]),
-
+    
     Xcode(number: "12.0",
           build: "12A7209",
           releaseKind: .gm,
@@ -426,10 +445,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12/Xcode_12.xip",
+                   sizeInBytes: 11209653545,
                    sha1: "1b69c0f8e7b35c1456211143bbb06c671fcfaaec"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-release-notes/")
           ]),
-
+    
     Xcode(number: "12.2",
           build: "12B5018i",
           releaseKind: .beta(1),
@@ -447,10 +467,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta/Xcode_12.2_beta.xip",
+                   sizeInBytes: 11185412181,
                    sha1: "de36198422072ebc908cdc111b343a8f10d6e8ea"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12_2-beta-release-notes")
           ]),
-
+    
     Xcode(number: "12.0",
           build: "12A7209",
           releaseKind: .gmSeed(1),
@@ -468,10 +489,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_GM_seed/Xcode_12_GM_seed.xip",
+                   sizeInBytes: 11209653545,
                    sha1: "1b69c0f8e7b35c1456211143bbb06c671fcfaaec"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-release-notes/")
           ]),
-
+    
     Xcode(number: "12.0",
           build: "12A8189n",
           releaseKind: .beta(6),
@@ -489,6 +511,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_6/Xcode_12_beta_6.xip",
+                   sizeInBytes: 11034804018,
                    sha1: "c491b29b34c5ca9aa350a72a64e07e634c235618"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
@@ -510,6 +533,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_5/Xcode_12_beta_5.xip",
+                   sizeInBytes: 11023984384,
                    sha1: "2964368078d0bdf4cf1251ed36f5a5af1139218d"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
@@ -531,10 +555,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_4/Xcode_12_beta_4.xip",
+                   sizeInBytes: 10938597383,
                    sha1: "f13949dbfff088b6f1ef7a6d9aebb92a25ef6a0c"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
-
+    
     Xcode(number: "12.0",
           build: "12A8169g",
           releaseKind: .beta(3),
@@ -552,10 +577,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_3/Xcode_12_beta_3.xip",
+                   sizeInBytes: 10966021639,
                    sha1: "f08d4a804cd73ce5a12f93dc61d3132e3d342aa0"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
-
+    
     Xcode(name: "Xcode (Universal)", number: "12.0",
           build: "12A8161k",
           releaseKind: .beta(2),
@@ -571,10 +597,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_for_macOS_Universal_Apps_beta_2/Xcode_12_for_macOS_Universal_Apps_beta_2.xip",
+                   sizeInBytes: 5977057053,
                    sha1: "c1de0c1f625859d4ce4baba522321afb071c46de"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-for-macos-universal-apps-beta-release-notes")
           ]),
-
+    
     Xcode(number: "12.0",
           build: "12A6163b",
           releaseKind: .beta(2),
@@ -592,10 +619,11 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_2/Xcode_12_beta_2.xip",
+                   sizeInBytes: 9479264560,
                    sha1: "8a7375ee790bab0c32057727cdd497633d74537e"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
-
+    
     Xcode(name: "Xcode (Universal)", number: "12.0",
           build: "12A8158a",
           releaseKind: .beta(1),
@@ -611,6 +639,7 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_for_macOS_Universal_Apps_beta/Xcode_12_for_macOS_Universal_Apps_beta.xip",
+                   sizeInBytes: 6146839721,
                    sha1: "acf85719da17d4190f57cbf7c04653ade5bbeba5"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-for-macos-universal-apps-beta-release-notes")
           ]),
@@ -632,8 +661,9 @@ let xcodes12: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_12_beta/Xcode_12_beta.xip",
+                   sizeInBytes: 9727104151,
                    sha1: "6c9bd8a762ac01d1030f4cc64f25784f787447bd"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-12-beta-release-notes")
           ]),
-
+    
 ]

@@ -26,14 +26,15 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4/Xcode_15.4.xip", sha1: "0e841786aaaff88feedf648f2b8b273616c39fdb"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4/Xcode_15.4.xip", sizeInBytes: 3427679872,
+                   sha1: "0e841786aaaff88feedf648f2b8b273616c39fdb"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_4-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.5_Simulator_Runtime/iOS_17.5_Simulator_Runtime.dmg", sha1: "124bbb48c4e14e60b02df18619084d010932f885"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10.5_Simulator_Runtime/watchOS_10.5_Simulator_Runtime.dmg", sha1: "44f7308895d686650175ed92a279807780ee3343"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17.5_Simulator_Runtime/tvOS_17.5_Simulator_Runtime.dmg", sha1: "d13485c3bb2164d8b71d7696d664f019dc46f311"),
             .runtime(.visionOS, url: "https://download.developer.apple.com/Developer_Tools/visionOS_1.2_Simulator_Runtime/visionOS_1.2_Simulator_Runtime.dmg", sha1: "dd405762c8729af741ef33e06fac57b4e11ede80")
           ]),
-
+    
     Xcode(number: "15.4",
           build: "15F31c",
           releaseKind: .releaseCandidate(1),
@@ -51,14 +52,15 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4_Release_Candidate/Xcode_15.4_Release_Candidate.xip", sha1: "5c2a760dec99c7170e1f86e6b05bf3c073bad276"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4_Release_Candidate/Xcode_15.4_Release_Candidate.xip", sizeInBytes: 3427583559,
+                   sha1: "5c2a760dec99c7170e1f86e6b05bf3c073bad276"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_4-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.5_Release_Candidate_Simulator_Runtime/iOS_17.5_Release_Candidate_Simulator_Runtime.dmg", sha1: "124bbb48c4e14e60b02df18619084d010932f885"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10.5_Release_Candidate_Simulator_Runtime/watchOS_10.5_Release_Candidate_Simulator_Runtime.dmg", sha1: "44f7308895d686650175ed92a279807780ee3343"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17.5_Release_Candidate_Simulator_Runtime/tvOS_17.5_Release_Candidate_Simulator_Runtime.dmg", sha1: "d13485c3bb2164d8b71d7696d664f019dc46f311"),
             .runtime(.visionOS, url: "https://download.developer.apple.com/Developer_Tools/visionOS_1.2_Release_Candidate_Simulator_Runtime/visionOS_1.2_Release_Candidate_Simulator_Runtime.dmg", sha1: "dd405762c8729af741ef33e06fac57b4e11ede80")
           ]),
-
+    
     Xcode(number: "15.4",
           build: "15F5021i",
           releaseKind: .beta(1),
@@ -76,7 +78,8 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4_beta/Xcode_15.4_beta.xip", sha1: "cbde3cae8a8ef10e99b2c75f64dda42a5085b7e4"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.4_beta/Xcode_15.4_beta.xip", sizeInBytes: 3404950447,
+                   sha1: "cbde3cae8a8ef10e99b2c75f64dda42a5085b7e4"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_4-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.5_beta_2_Simulator_Runtime/iOS_17.5_beta_2_Simulator_Runtime.dmg", sha1: "815701a08ddc1653253d29c7affc5c3f4ba5d73f"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10.5_beta_2_Simulator_Runtime/watchOS_10.5_beta_2_Simulator_Runtime.dmg", sha1: "474becf7f149a4b6ab87b0e11c4e957c8bdd3798"),
@@ -100,7 +103,8 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3/Xcode_15.3.xip", sha1: "f5fc8f91c15ae9d64dcce913a9f012282b062c2c"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3/Xcode_15.3.xip", sizeInBytes: 3399036468,
+                   sha1: "f5fc8f91c15ae9d64dcce913a9f012282b062c2c"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes")
           ]),
     
@@ -121,7 +125,8 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate_2/Xcode_15.3_Release_Candidate_2.xip", sha1: "f5fc8f91c15ae9d64dcce913a9f012282b062c2c"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate_2/Xcode_15.3_Release_Candidate_2.xip", sizeInBytes: 3399036468,
+                   sha1: "f5fc8f91c15ae9d64dcce913a9f012282b062c2c"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.4_Release_Candidate_Simulator_Runtime/iOS_17.4_Release_Candidate_Simulator_Runtime.dmg", sha1: "7b930c544403806f3a4f99bb48e80f4ef1533f50")
           ]),
@@ -143,7 +148,8 @@ let xcodes15: Array<Xcode> = [
             .swift(number: "5.10", build: "5.10.0.13")
           ],
           links: [
-            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate/Xcode_15.3_Release_Candidate.xip", sha1: "cb1dbf26cf046d401af3b151f393459b66b9a4a2"),
+            .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate/Xcode_15.3_Release_Candidate.xip", sizeInBytes: 3401252732,
+                   sha1: "cb1dbf26cf046d401af3b151f393459b66b9a4a2"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes")
           ]),
     
@@ -165,6 +171,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta_3/Xcode_15.3_beta_3.xip", 
+                   sizeInBytes: 3409328169,
                    sha1: "facfba2cd84292b748abae4196509fc38dbf1144"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.4_beta_3_Simulator_Runtime/iOS_17.4_beta_3_Simulator_Runtime.dmg", 
@@ -195,6 +202,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta_2/Xcode_15.3_beta_2.xip", 
+                   sizeInBytes: 3407073624,
                    sha1: "3de2de44b6dff33022a8bc2c5abba0c2fdddc3f4"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.4_beta_2_Simulator_Runtime/iOS_17.4_beta_2_Simulator_Runtime.dmg", 
@@ -225,6 +233,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta/Xcode_15.3_beta.xip", 
+                   sizeInBytes: 3408100382,
                    sha1: "b842a4de915788844d4291e12b5f2d390abc50b4"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_3-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.4_beta_Simulator_Runtime/iOS_17.4_beta_Simulator_Runtime.dmg", 
@@ -253,6 +262,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.2/Xcode_15.2.xip", 
+                   sizeInBytes: 3355129366,
                    sha1: "3f1e6943264ba640f83e655768df439902acc406"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_2-release-notes")
           ]),
@@ -275,6 +285,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.2_beta/Xcode_15.2_beta.xip", 
+                   sizeInBytes: 3351705296,
                    sha1: "b6e2a7058c0464ecf0b3f4f286b5b5ea2dfbaa8d"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_2-release-notes"),
             .runtime(.visionOS, url: "https://download.developer.apple.com/Developer_Tools/visionOS_1_beta_7_Simulator_Runtime/visionOS_1_beta_7_Simulator_Runtime.dmg", 
@@ -298,6 +309,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.1/Xcode_15.1.xip",
+                   sizeInBytes: 3136517686,
                    sha1: "95f282337ae6a88bff970994100d00d10470df70"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_1-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.2_Simulator_Runtime/iOS_17.2_Simulator_Runtime.dmg",
@@ -325,6 +337,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.1_Release_Candidate/Xcode_15.1_Release_Candidate.xip", 
+                   sizeInBytes: 3136517686,
                    sha1: "95f282337ae6a88bff970994100d00d10470df70"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_1-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.2_Release_Candidate_Simulator_Runtime/iOS_17.2_Release_Candidate_Simulator_Runtime.dmg", 
@@ -353,6 +366,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta_3/Xcode_15.1_beta_3.xip",
+                   sizeInBytes: 3356589761,
                    sha1: "985a2d5b37af45a7775d723bd10730b0a7359d00"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_1-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.2_beta_3_Simulator_Runtime/iOS_17.2_beta_3_Simulator_Runtime.dmg",
@@ -382,6 +396,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta_2/Xcode_15.1_beta_2.xip", 
+                   sizeInBytes: 3419004678,
                    sha1: "bebb5affa9fb4a168c83dd8719e88f8f78eb8267"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_1-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.2_beta_Simulator_Runtime/iOS_17.2_beta_Simulator_Runtime.dmg", 
@@ -409,6 +424,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.0.1/Xcode_15.0.1.xip",
+                   sizeInBytes: 3183641115,
                    sha1: "ca99e27c55514de87965e33849dd7d9b910d61b1"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_0_1-release-notes")
           ]),
@@ -430,6 +446,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.0.1_Release_Candidate/Xcode_15.0.1_Release_Candidate.xip", 
+                   sizeInBytes: 3183641115,
                    sha1: "ca99e27c55514de87965e33849dd7d9b910d61b1"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_0_1-release-notes")
           ]),
@@ -452,6 +469,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta/Xcode_15.1_beta.xip", 
+                   sizeInBytes: 3415175674,
                    sha1: "6d268fe956b27d1f296413de66fad85585bbe357"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15_1-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17.0.1_Simulator_Runtime/iOS_17.0.1_Simulator_Runtime.dmg", 
@@ -477,6 +495,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15/Xcode_15.xip",
+                   sizeInBytes: 3179520441,
                    sha1: "eb46cd5bc039d713729b2715734da308908334b1"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_Simulator_Runtime/iOS_17_Simulator_Runtime.dmg",
@@ -504,6 +523,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_Release_Candidate/Xcode_15_Release_Candidate.xip",
+                   sizeInBytes: 3179520441,
                    sha1: "eb46cd5bc039d713729b2715734da308908334b1"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_Simulator_Runtime_Release_Candidate/iOS_17_Simulator_Runtime_Release_Candidate.dmg",
@@ -532,6 +552,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_8/Xcode_15_beta_8.xip",
+                   sizeInBytes: 3349418627,
                    sha1: "c374ebd0848f75a7f22701b3fe2966a4a36aab90"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_8_Simulator_Runtime/iOS_17_beta_8_Simulator_Runtime.dmg",
@@ -562,6 +583,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_7/Xcode_15_beta_7.xip",
+                   sizeInBytes: 3356164356,
                    sha1: "ebb5e5197742be03ae0a0da06dde6779a9d6de45"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_7_Simulator_Runtime/iOS_17_beta_7_Simulator_Runtime.dmg",
@@ -590,6 +612,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_6/Xcode_15_beta_6.xip",
+                   sizeInBytes: 3406041544,
                    sha1: "f19855468fdba728e5a5b87e62a2b3ce99583226"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_5_Simulator_Runtime/iOS_17_beta_5_Simulator_Runtime.dmg",
@@ -618,6 +641,7 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_5/Xcode_15_beta_5.xip",
+                   sizeInBytes: 3402517894,
                    sha1: "6ee6c925fc96ca62eb372d1f833c75cd95e8f2d3"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_4_Simulator_Runtime/iOS_17_beta_4_Simulator_Runtime.dmg",
@@ -648,11 +672,12 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_4/Xcode_15_beta_4.xip",
+                   sizeInBytes: 3351367364,
                    sha1: "5da0a1e6ad538e78a59de38a41e6dbab05a3ac1f"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             
-            .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_3/iOS_17_beta_3_Simulator_Runtime.dmg",
-                     sha1: "c767c32b63693b190197890c0e8727dd81fea3e2"),
+                .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_3/iOS_17_beta_3_Simulator_Runtime.dmg",
+                         sha1: "c767c32b63693b190197890c0e8727dd81fea3e2"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10_beta_3/watchOS_10_beta_3_Simulator_Runtime.dmg",
                      sha1: "076a572cf59b559e351360dbf9c5277ee192afd9"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17_beta_3/tvOS_17_beta_3_Simulator_Runtime.dmg",
@@ -679,11 +704,12 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_3/Xcode_15_beta_3.xip",
+                   sizeInBytes: 3330874796,
                    sha1: "0ce6f0d26fd2b982b0dc62c218416c769a70d4f8"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             
-            .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_3/iOS_17_beta_3_Simulator_Runtime.dmg",
-                     sha1: "c767c32b63693b190197890c0e8727dd81fea3e2"),
+                .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_3/iOS_17_beta_3_Simulator_Runtime.dmg",
+                         sha1: "c767c32b63693b190197890c0e8727dd81fea3e2"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10_beta_3/watchOS_10_beta_3_Simulator_Runtime.dmg",
                      sha1: "076a572cf59b559e351360dbf9c5277ee192afd9"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17_beta_3/tvOS_17_beta_3_Simulator_Runtime.dmg",
@@ -710,11 +736,12 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_2/Xcode_15_beta_2.xip",
+                   sizeInBytes: 3315110739,
                    sha1: "eb041f673cc57a192f27fa92b44314c72456877d"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             
-            .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_2/iOS_17_beta_2_Simulator_Runtime.dmg",
-                     sha1: "ac301c943f02fcfcea6aac87f200e6eead28e309"),
+                .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta_2/iOS_17_beta_2_Simulator_Runtime.dmg",
+                         sha1: "ac301c943f02fcfcea6aac87f200e6eead28e309"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10_beta_2/watchOS_10_beta_2_Simulator_Runtime.dmg",
                      sha1: "ed2387ce60e2a0c82ef44a0aadae61c2fd20ef9d"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17_beta_2/tvOS_17_beta_2_Simulator_Runtime.dmg",
@@ -740,11 +767,12 @@ let xcodes15: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_15_beta/Xcode_15_beta.xip",
+                   sizeInBytes: 3090276981,
                    sha1: "681573706f7c4bc24eecb5d9c3fd3230d053e225"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-15-release-notes"),
             
-            .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta/iOS_17_beta_Simulator_Runtime.dmg",
-                     sha1: "4b3a005bd43511fcf6be43c7534b4fb5f2951b05"),
+                .runtime(.iOS, url: "https://download.developer.apple.com/Developer_Tools/iOS_17_beta/iOS_17_beta_Simulator_Runtime.dmg",
+                         sha1: "4b3a005bd43511fcf6be43c7534b4fb5f2951b05"),
             .runtime(.watchOS, url: "https://download.developer.apple.com/Developer_Tools/watchOS_10_beta/watchOS_10_beta_Simulator_Runtime.dmg",
                      sha1: "d8de3abe3e7f7bead50c6a5f39ab5ee2fc0ae44b"),
             .runtime(.tvOS, url: "https://download.developer.apple.com/Developer_Tools/tvOS_17_beta/tvOS_17_beta_Simulator_Runtime.dmg",

@@ -18,6 +18,7 @@ let xcodes1: Array<Xcode> = [
           requires: "10.3",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_v1.5/xcode_tools_1.5_cd.dmg.bin",
+                   sizeInBytes: 390483551,
                    sha1: "8791a663a35609f6e991f68f48f47f7ea1409fc7"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_v1.5/554_xcode_tools_1.5_read_me.pdf")
           ]),
@@ -52,6 +53,7 @@ let xcodes1: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Mac_OS_X/Mac_OS_X_10.3_Build_7B85/7B85_Xcode_CD.dmg",
+                   sizeInBytes: 612428171,
                    sha1: "819faddc921e8e396fce003100c67d8b4e675ab0")
           ])
 ]

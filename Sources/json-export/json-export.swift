@@ -55,7 +55,7 @@ struct JSONExport: ParsableCommand {
         if pretty { options.insert(.prettyPrinted) }
         let oldStyleData = try JSONSerialization.data(withJSONObject: oldStyleJSON, options: options)
         
-//        try write(oldStyleData, to: "data.json")
+        try write(oldStyleData, to: "data.json")
         
         return String(data: oldStyleData, encoding: .utf8)!
     }

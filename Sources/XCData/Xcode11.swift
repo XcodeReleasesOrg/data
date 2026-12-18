@@ -10,7 +10,7 @@ import Foundation
 import XcodeReleases
 
 let xcodes11: Array<Xcode> = [
-
+    
     Xcode(number: "11.7",
           build: "11E801a",
           releaseKind: .gm,
@@ -28,6 +28,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.7/Xcode_11.7.xip",
+                   sizeInBytes: 8150585507,
                    sha1: "6cf1dbd6646d790a99e70501e0c6560f4e0b9f46"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-11_7-release-notes")
           ]),
@@ -49,10 +50,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.7_beta/Xcode_11.7_beta.xip",
+                   sizeInBytes: 8150585507,
                    sha1: "6cf1dbd6646d790a99e70501e0c6560f4e0b9f46"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-11_7-beta-release-notes/")
           ]),
-
+    
     Xcode(number: "11.6",
           build: "11E708",
           releaseKind: .gm,
@@ -70,10 +72,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.6/Xcode_11.6.xip",
+                   sizeInBytes: 8148095139,
                    sha1: "1313680c15af41fa39be95457a13134ec7699ccc"),
             .notes("https://developer.apple.com/documentation/xcode-release-notes/xcode-11_6-release-notes")
           ]),
-
+    
     Xcode(number: "11.6",
           build: "11N700h",
           releaseKind: .beta(1),
@@ -91,10 +94,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.6_beta/Xcode_11.6_beta.xip",
+                   sizeInBytes: 8148226209,
                    sha1: "a65fbe2314b3abff410ea9eaeb02eed055fd55df"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_6_beta_release_notes")
           ]),
-
+    
     Xcode(number: "11.5",
           build: "11E608c",
           releaseKind: .gm,
@@ -112,10 +116,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.5/Xcode_11.5.xip",
+                   sizeInBytes: 8124240037,
                    sha1: "4654b261841d0336cb90ea1c82d15fd7aa03c982"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_5_release_notes")
           ]),
-
+    
     Xcode(number: "11.5",
           build: "11E608c",
           releaseKind: .gmSeed(1),
@@ -133,6 +138,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.5_GM_Seed/Xcode_11.5_GM_Seed.xip",
+                   sizeInBytes: 8124240037,
                    sha1: "4654b261841d0336cb90ea1c82d15fd7aa03c982"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_5_gm_seed_release_notes")
           ]),
@@ -154,10 +160,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.5_beta_2/Xcode_11.5_beta_2.xip",
+                   sizeInBytes: 8123584674,
                    sha1: "5c18ee9ecd77439d0981005d6d69ef2ea6894a6c"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_5_beta_2_release_notes")
           ]),
-
+    
     Xcode(number: "11.5",
           build: "11N605c",
           releaseKind: .beta(1),
@@ -175,10 +182,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.5_beta/Xcode_11.5_beta.xip",
+                   sizeInBytes: 8122863782,
                    sha1: "65aec9569554c8952bb145f9d33a65895ef1966d"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_5_beta_release_notes")
           ]),
-
+    
     Xcode(number: "11.4.1",
           build: "11E503a",
           releaseKind: .gm,
@@ -196,10 +204,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.4.1/Xcode_11.4.1.xip",
+                   sizeInBytes: 8108773540,
                    sha1: "32a106e48c9907cd230d6a27e923e9aaf6685358"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_4_1_release_notes")
           ]),
-
+    
     Xcode(number: "11.4",
           build: "11E146",
           releaseKind: .gm,
@@ -217,6 +226,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.4/Xcode_11.4.xip",
+                   sizeInBytes: 8111919274,
                    sha1: "7c1151670760be55c5c8b09be1aa2a17291dc468"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_4_release_notes")
           ]),
@@ -238,10 +248,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta_3/Xcode_11.4_beta_3.xip",
+                   sizeInBytes: 8102285476,
                    sha1: "6fdfcf4e915fa54cfffba828fb5f314caeb37b13"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_4_beta_3_release_notes")
           ]),
-
+    
     Xcode(number: "11.4",
           build: "11N123k",
           releaseKind: .beta(2),
@@ -259,10 +270,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta_2/Xcode_11.4_beta_2.xip",
+                   sizeInBytes: 8057131168,
                    sha1: "a55e450133c2d49e1986f33026768fe8dbb223aa"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_4_beta_2_release_notes")
           ]),
-
+    
     Xcode(number: "11.4",
           build: "11N111s",
           releaseKind: .beta(1),
@@ -280,10 +292,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta/Xcode_11.4_beta.xip",
+                   sizeInBytes: 8040943774,
                    sha1: "14e4e508734112a8f582d58651e1b0459bc575ec"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_4_beta_release_notes")
           ]),
-
+    
     Xcode(number: "11.3.1",
           build: "11C505",
           releaseKind: .gm,
@@ -301,10 +314,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.3.1/Xcode_11.3.1.xip",
+                   sizeInBytes: 7843352719,
                    sha1: "d5773e61189595cbb639c3e1c460b38d8c1e19ae"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_3_1_release_notes")
           ]),
-
+    
     Xcode(number: "11.3",
           build: "11C29",
           releaseKind: .gm,
@@ -322,10 +336,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.3/Xcode_11.3.xip",
+                   sizeInBytes: 7845187734,
                    sha1: "7c192e5023cb5d538c601ce301dc69972102d99f"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_3_release_notes")
           ]),
-
+    
     Xcode(number: "11.3",
           build: "11C24b",
           releaseKind: .beta(1),
@@ -343,10 +358,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.3_beta/Xcode_11.3_beta.xip",
+                   sizeInBytes: 7831687317,
                    sha1: "2f455410ec068e233125f964a6209c3f5447f735"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_3_beta_release_notes/")
           ]),
-
+    
     Xcode(number: "11.2.1",
           build: "11B500",
           releaseKind: .gm,
@@ -364,10 +380,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.2.1/Xcode_11.2.1.xip",
+                   sizeInBytes: 7821856908,
                    sha1: "c315f36b0e9e524ee9f9cd796c820e2bed83bac4"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_2_1_release_notes")
           ]),
-
+    
     Xcode(number: "11.2.1",
           build: "11B53",
           releaseKind: .gmSeed(1),
@@ -385,10 +402,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.2.1_GM_Seed/Xcode_11.2.1_GM_Seed.xip",
+                   sizeInBytes: 7822250127,
                    sha1: "fc4ebcd7ed261d35d01084c73df54c1ef979c834"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_2_1_gm_seed_release_notes/")
           ]),
-
+    
     Xcode(number: "11.2",
           build: "11B52",
           releaseKind: .gm,
@@ -406,10 +424,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.2/Xcode_11.2.xip",
+                   sizeInBytes: 7821856919,
                    sha1: "086dc9123834779f47303f264993770b58ab1d9d"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_2_release_notes")
           ]),
-
+    
     Xcode(number: "11.2",
           build: "11B44",
           releaseKind: .beta(2),
@@ -427,10 +446,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.2_beta_2/Xcode_11.2_beta_2.xip",
+                   sizeInBytes: 7805079698,
                    sha1: "f7201b2d2277d365a0252cfee9769dd08a0e9516"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_2_beta_2_release_notes")
           ]),
-
+    
     Xcode(number: "11.1",
           build: "11A1027",
           releaseKind: .gm,
@@ -448,10 +468,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.1/Xcode_11.1.xip",
+                   sizeInBytes: 7675842712,
                    sha1: "c370f332d6a65f878b40d1e9d14b9ef8f1b13aae"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_1_release_notes/")
           ]),
-
+    
     Xcode(number: "11.2",
           build: "11B41",
           releaseKind: .beta(1),
@@ -469,10 +490,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.2_beta/Xcode_11.2_beta.xip",
+                   sizeInBytes: 7764643981,
                    sha1: "c57a2e109cfc651d203b09e4614f8729717767cb"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_2_beta_release_notes/")
           ]),
-
+    
     Xcode(number: "11.1",
           build: "11A1027",
           releaseKind: .gmSeed(1),
@@ -490,10 +512,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11.1_GM_Seed/Xcode_11.1_GM_Seed.xip",
+                   sizeInBytes: 7675842712,
                    sha1: "c370f332d6a65f878b40d1e9d14b9ef8f1b13aae"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_1_release_notes/")
           ]),
-
+    
     Xcode(number: "11.0",
           build: "11A420a",
           releaseKind: .gm,
@@ -511,10 +534,11 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11/Xcode_11.xip",
+                   sizeInBytes: 7666994391,
                    sha1: "56d3480bb706429c4c15e422d65804ad039338bc"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_release_notes")
           ]),
-
+    
     Xcode(number: "11.0",
           build: "11A420a",
           releaseKind: .gmSeed(2),
@@ -532,6 +556,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_GM_Seed_2/Xcode_11_GM_Seed_2.xip",
+                   sizeInBytes: 7666994391,
                    sha1: "56d3480bb706429c4c15e422d65804ad039338bc"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_release_notes")
           ]),
@@ -553,6 +578,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_GM_Seed/Xcode_11_GM_Seed.xip",
+                   sizeInBytes: 7666666713,
                    sha1: "ec44755a2101dc4c72cc7b35cfb68e2208f7c522"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_release_notes")
           ]),
@@ -574,6 +600,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_7/Xcode_11_Beta_7.xip",
+                   sizeInBytes: 7536839899,
                    sha1: "33eef80728577557f640d7b114864d58ab3b0679"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_7_release_notes")
           ]),
@@ -595,6 +622,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_6/Xcode_11_Beta_6.xip",
+                   sizeInBytes: 7536577764,
                    sha1: "30c11cf25ff14231e12e0abc117f296dcf8de021"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_6_release_notes")
           ]),
@@ -616,6 +644,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_5/Xcode_11_Beta_5.xip",
+                   sizeInBytes: 7525698778,
                    sha1: "7ce156434cb6dfdb3cf743c843cf9f65c3044487"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_5_release_notes")
           ]),
@@ -637,6 +666,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_4/Xcode_11_Beta_4.xip",
+                   sizeInBytes: 7621053661,
                    sha1: "0dceb035c3a3258af3fa7b3d08756da2c80f7808"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_4_release_notes")
           ]),
@@ -658,6 +688,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_3/Xcode_11_Beta_3.xip",
+                   sizeInBytes: 7765101787,
                    sha1: "a39d703a28c3af7679c1dfd3f65a18bd4999fed4"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_3_release_notes")
           ]),
@@ -679,6 +710,7 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_2/Xcode_11_Beta_2.xip",
+                   sizeInBytes: 7688490200,
                    sha1: "f8f9583bb83d44c37522f82ef92697fb784e3652"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_2_release_notes")
           ]),
@@ -700,8 +732,9 @@ let xcodes11: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/WWDC_2019/Xcode_11_Beta/Xcode_11_Beta.xip",
+                   sizeInBytes: 7655460061,
                    sha1: "5a1bdd7898ffb69acc76864b69a01404eb522683"),
             .notes("https://developer.apple.com/documentation/xcode_release_notes/xcode_11_beta_release_notes")
           ]),
-
+    
 ]

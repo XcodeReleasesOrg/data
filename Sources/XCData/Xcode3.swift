@@ -10,7 +10,7 @@ import Foundation
 import XcodeReleases
 
 let xcodes3: Array<Xcode> = [
-
+    
     Xcode(number: "3.2.6",
           build: "10M25xx",
           releaseKind: .release,
@@ -28,10 +28,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3.2.6_and_ios_sdk_4.3.dmg",
+                   sizeInBytes: 4443150993,
                    sha1: "a63e76e32f1c3d201321165e8361ad0400f39f7d"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3_and_ios_sdk_4.3_readme.pdf")
           ]),
-
+    
     Xcode(number: "3.2.5",
           build: "10M2423",
           releaseKind: .release,
@@ -49,10 +50,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/ios/ios_sdk_4.2__final/xcode_3.2.5_and_ios_sdk_4.2_final.dmg",
+                   sizeInBytes: 3782241266,
                    sha1: "ff0b976cc991264dc0df571d01881cd39e112c1f"),
             .notes("https://download.developer.apple.com/ios/ios_sdk_4.2__final/readme_xcode_3.2.5_and_ios_4.2.pdf")
           ]),
-
+    
     Xcode(number: "3.2.4",
           build: "10M2309",
           releaseKind: .release,
@@ -71,6 +73,7 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/ios/ios_sdk_4.1__final/xcode_3.2.4_and_ios_sdk_4.1.dmg",
+                   sizeInBytes: 3154281265,
                    sha1: "970cc01f0edc22789f963560879069d6b94b37d4"),
             .notes("https://download.developer.apple.com/ios/ios_sdk_4.1__final/finalv2_about_xcode_3.2.4_and_ios_sdk_4.1.pdf")
           ]),
@@ -83,7 +86,7 @@ let xcodes3: Array<Xcode> = [
           sdks: [
             .iOS(number: "3.2"),
             .iOS(number: "4.0.2")
-         ],
+          ],
           compilers: [
             .gcc(number: "4.0", build: "5494"),
             .gcc(number: "4.2", build: "5664"),
@@ -93,9 +96,10 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/ios/ios_sdk_4.0.2__final/xcode_3.2.3_and_ios_sdk_4.0.2.dmg",
+                   sizeInBytes: 2675189630,
                    sha1: "643c30f02575ee256a7ee1d15b5207602bb6d80d")
           ]),
-
+    
     Xcode(number: "3.2.3",
           build: "10M2262",
           releaseKind: .release,
@@ -114,10 +118,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/ios/ios_sdk_4.0.1__final/xcode_3.2.3_and_ios_sdk_4.0.1.dmg",
+                   sizeInBytes: 2446068106,
                    sha1: "2f819168d227c71ca9e308d0c2d99f7f28bff2d3"),
             .notes("https://download.developer.apple.com/ios/ios_sdk_4.0.1__final/final_about_xcode_3.2.3_and_ios_sdk_4.0.1.pdf")
           ]),
-
+    
     Xcode(number: "3.2.2",
           build: "10M2154",
           releaseKind: .release,
@@ -128,10 +133,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.2.2_developer_tools_beta_20728/xcode322_2148_developerdvd.dmg",
+                   sizeInBytes: 780887329,
                    sha1: "7a5e2fa7ee2a93c933c3ecdddafc68c5ae5299e0"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.2.2_developer_tools_beta_20728/about_xcode_3.2.2.pdf")
           ]),
-
+    
     Xcode(number: "3.2.1",
           build: "10M2020",
           releaseKind: .release,
@@ -145,10 +151,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.2.1_developer_tools/xcode321_10m2003_developerdvd.dmg",
+                   sizeInBytes: 787658017,
                    sha1: "59f42c249530199d07ef228f9c262f701ee2204e"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.2.1_developer_tools/about_xcode_3.2.1.pdf")
           ]),
-
+    
     Xcode(number: "3.2",
           build: "10A432",
           releaseKind: .release,
@@ -167,10 +174,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.2/xcode3210a432.dmg",
+                   sizeInBytes: 785073678,
                    sha1: "cb47ef8de976ae5acd5570d0bb1df5cca2addbe0"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.2/about_xcode_3.2.pdf")
           ]),
-
+    
     Xcode(number: "3.1.4",
           build: "9M2809",
           releaseKind: .release,
@@ -184,10 +192,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.1.4_developer_tools/xcode314_2809_developerdvd.dmg",
+                   sizeInBytes: 1041278004,
                    sha1: "143639af09af993d1f6ea45319ddcca0cf65df72"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.1.4_developer_tools/about_xcode_tools_3.1.4.pdf")
           ]),
-
+    
     Xcode(number: "3.1.3",
           build: "9M2736",
           releaseKind: .release,
@@ -198,10 +207,11 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.1.3_developer_tools/xcode313_2736_developerdvd.dmg",
+                   sizeInBytes: 1042994110,
                    sha1: "666267db103ce5001f6004f032834216daa63bdc"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.1.3_developer_tools/about_xcode_tools_3.1.3.pdf")
           ]),
-
+    
     Xcode(number: "3.1.2",
           build: "9M2621",
           releaseKind: .release,
@@ -209,10 +219,11 @@ let xcodes3: Array<Xcode> = [
           requires: "10.5",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.1.2_developer_tools/xcode312_2621_developerdvd.dmg",
+                   sizeInBytes: 1044222792,
                    sha1: "12a4d23266db2c4c9e3891a9c07b280cefa576b3"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.1.2_developer_tools/about_xcode_tools_3.1.2.pdf")
           ]),
-
+    
     Xcode(number: "3.1.1",
           build: "9M2517",
           releaseKind: .release,
@@ -220,10 +231,11 @@ let xcodes3: Array<Xcode> = [
           requires: "10.5",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.1.1_developer_tools_preview_1/xcode311_9m2517_developerdvd.dmg",
+                   sizeInBytes: 1058505780,
                    sha1: "27f436c179cd9ff1d263e6507a0f5aeb3cf4e3ac"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.1.1_developer_tools_preview_1/about_xcode_3.1.1_tools.pdf")
           ]),
-
+    
     Xcode(number: "3.1",
           build: "9M2199",
           releaseKind: .release,
@@ -231,10 +243,11 @@ let xcodes3: Array<Xcode> = [
           requires: "10.5",
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.1_developer_tools/xcode31_2199_developerdvd.dmg",
+                   sizeInBytes: 1111753662,
                    sha1: "e90f21f262dec5f1dae983e8fb53a613f2cc72b0"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.1_developer_tools/about_xcode_tools_3.1.pdf")
           ]),
-
+    
     Xcode(number: "3.0",
           build: "9A581",
           releaseKind: .release,
@@ -248,6 +261,7 @@ let xcodes3: Array<Xcode> = [
           ],
           links: [
             .xcode("https://download.developer.apple.com/Developer_Tools/xcode_3.0/xcode_3.0.dmg",
+                   sizeInBytes: 1249928008,
                    sha1: "fc212a810cd72fb224199b4f5977beb377042fad"),
             .notes("https://download.developer.apple.com/Developer_Tools/xcode_3.0/xcode_3.0_release_notes.pdf")
           ])
